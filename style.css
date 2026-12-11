@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+background: #101010;
+color: white;
+font-family: Arial, sans-serif;
+}
+
+header {
+background: #080808;
+padding: 22px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+border-bottom: 2px solid #e00000;
+}
+
+.logo {
+font-size: 22px;
+font-weight: bold;
+}
+
+.logo span {
+color: #e00000;
+}
+
+nav {
+display: flex;
+gap: 20px;
+flex-wrap: wrap;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+font-size: 14px;
+}
+
+nav a:hover {
+color: #ff2222;
+}
+
+.hero {
+min-height: 430px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+padding: 30px;
+background: linear-gradient(135deg, #171717, #360000);
+}
+
+.hero h1 {
+font-size: 38px;
+color: #ff2222;
+margin-bottom: 15px;
+}
+
+.hero h2 {
+margin-bottom: 15px;
+}
+
+.hero p {
+color: #ccc;
+margin-bottom: 30px;
+}
+
+.botao {
+background: #e00000;
+color: white;
+padding: 15px 30px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+transition: 0.3s;
+}
+
+.botao:hover {
+background: #ff3333;
+transform: scale(1.05);
+}
+
+section:not(.hero) {
+padding: 55px 20px;
+text-align: center;
+}
+
+section h2 {
+color: #ff3333;
+margin-bottom: 30px;
+}
+
+#lista-marcas,
+#lista-produtos {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+gap: 15px;
+max-width: 1000px;
+margin: auto;
+}
+
+.card {
+background: #1c1c1c;
+padding: 25px 15px;
+border: 1px solid #333;
+border-radius: 10px;
+transition: 0.3s;
+}
+
+.card:hover {
+border-color: #ff2222;
+transform: translateY(-5px);
+}
+
+footer {
+background: #080808;
+border-top: 2px solid #e00000;
+text-align: center;
+padding: 25px;
+color: #888;
+}
+
+@media (max-width: 600px) {
+header {
+justify-content: center;
+gap: 20px;
+}
+
+nav {
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 28px;
+}
+
+}
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 999;
+}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:999;overflow:auto}
+.conteudo{background:#1c1c1c;color:#fff;max-width:600px;margin:5% auto;padding:20px;border-radius:12px;position:relative}
+.conteudo h2{color:#ff3030}
+.x{position:absolute;top:10px;right:15px;font-size:34px;cursor:pointer}
+.bico{margin-bottom:20px}
+.bico img{width:100%;border-radius:8px}
